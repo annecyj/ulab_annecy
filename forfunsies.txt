@@ -1,0 +1,3 @@
+drink: strawberry smoothie
+food spot: noodle dynasty
+hobby: listening to music
